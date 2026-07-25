@@ -9,8 +9,8 @@ authors = [
 ]
 dependencies = [
     "rich>=13.0.0",
-    "pydantic>=2.0.0",
-    "platformdirs>=4.0.0",
+    "pydantic>=2.13.4",
+    "platformdirs>=4.11.0",
     "tomli-w>=1.0.0",
 ]
 
@@ -22,12 +22,12 @@ package = true
 
 [dependency-groups]
 dev = [
-    "mypy>=1.0.0",
-    "pre-commit>=4.0.0",
-    "pytest>=8.0.0",
-    "pytest-asyncio>=0.23.0",
+    "mypy>=2.3.0",
+    "pre-commit>=4.6.1",
+    "pytest>=9.1.1",
+    "pytest-asyncio>=1.4.0",
     "pytest-cov>=4.1.0",
-    "ruff>=0.3.0",
+    "ruff>=0.16.0",
 ]
 
 [build-system]
